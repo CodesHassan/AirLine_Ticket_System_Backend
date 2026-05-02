@@ -1,0 +1,61 @@
+const flights = [
+  {
+    id: 'PK201',
+    airline: 'Pakistan Airlines',
+    from: 'Karachi',
+    to: 'Dubai',
+    departureTime: '08:00 AM',
+    arrivalTime: '10:30 AM',
+    duration: '2h 30m',
+    price: 35000,
+    date: '2025-08-01',
+    totalSeats: 30,
+  },
+  {
+    id: 'EK500',
+    airline: 'Emirates',
+    from: 'Karachi',
+    to: 'Dubai',
+    departureTime: '02:00 PM',
+    arrivalTime: '04:30 PM',
+    duration: '2h 30m',
+    price: 55000,
+    date: '2025-08-01',
+    totalSeats: 30,
+  },
+  {
+    id: 'PK305',
+    airline: 'Pakistan Airlines',
+    from: 'Lahore',
+    to: 'London',
+    departureTime: '11:00 PM',
+    arrivalTime: '06:00 AM',
+    duration: '8h 00m',
+    price: 120000,
+    date: '2025-08-01',
+    totalSeats: 30,
+  },
+  {
+    id: 'QR710',
+    airline: 'Qatar Airways',
+    from: 'Islamabad',
+    to: 'Doha',
+    departureTime: '05:00 AM',
+    arrivalTime: '07:00 AM',
+    duration: '3h 00m',
+    price: 48000,
+    date: '2025-08-01',
+    totalSeats: 30,
+  },
+];
+
+const routeGraph = {
+  Karachi:   ['Dubai', 'Islamabad', 'Lahore'],
+  Lahore:    ['London', 'Karachi', 'Dubai'],
+  Islamabad: ['Doha', 'Karachi'],
+  Dubai:     ['Karachi', 'Lahore'],
+  Doha:      ['Islamabad'],
+  London:    ['Lahore'],
+};
+
+module.exports = { flights, routeGraph };
